@@ -1,0 +1,11 @@
+C:\Users\Worldtech Computer\source\repos\LESSON__1\LESSON1_Example2\LESSON1\LESSON1\bin\Debug\LESSON1.exe.config
+C:\Users\Worldtech Computer\source\repos\LESSON__1\LESSON1_Example2\LESSON1\LESSON1\bin\Debug\LESSON1.exe
+C:\Users\Worldtech Computer\source\repos\LESSON__1\LESSON1_Example2\LESSON1\LESSON1\bin\Debug\LESSON1.pdb
+C:\Users\Worldtech Computer\source\repos\LESSON__1\LESSON1_Example2\LESSON1\LESSON1\obj\Debug\LESSON1.csproj.AssemblyReference.cache
+C:\Users\Worldtech Computer\source\repos\LESSON__1\LESSON1_Example2\LESSON1\LESSON1\obj\Debug\LESSON1.Activity1.resources
+C:\Users\Worldtech Computer\source\repos\LESSON__1\LESSON1_Example2\LESSON1\LESSON1\obj\Debug\LESSON1.Properties.Resources.resources
+C:\Users\Worldtech Computer\source\repos\LESSON__1\LESSON1_Example2\LESSON1\LESSON1\obj\Debug\LESSON1.csproj.GenerateResource.cache
+C:\Users\Worldtech Computer\source\repos\LESSON__1\LESSON1_Example2\LESSON1\LESSON1\obj\Debug\LESSON1.csproj.CoreCompileInputs.cache
+C:\Users\Worldtech Computer\source\repos\LESSON__1\LESSON1_Example2\LESSON1\LESSON1\obj\Debug\LESSON1.exe
+C:\Users\Worldtech Computer\source\repos\LESSON__1\LESSON1_Example2\LESSON1\LESSON1\obj\Debug\LESSON1.pdb
+C:\Users\Worldtech Computer\source\repos\LESSON__1\LESSON1_Example2\LESSON1\LESSON1\obj\Debug\LESSON1.exe.config
